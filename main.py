@@ -1,19 +1,19 @@
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-# The exact payload from your original Worker
+# The exact payload from your original Worker, repointed at the -k5 fleet
 PAYLOAD = {
-    "wssUrl": "wss://code-relay-vr-k4-8f763f06a20a.herokuapp.com/ws",
-    "usWssUrl": "wss://code-extracttr-dt-us-k4-8f3248baf461.herokuapp.com/ws",
-    "wssUrls": ["wss://code-relay-vr-k4-8f763f06a20a.herokuapp.com/ws"],
-    "authUrls": ["https://code-auth-1-d4-k4-e161b0483133.herokuapp.com/check"],
-    "authUrl": "https://code-auth-1-d4-k4-e161b0483133.herokuapp.com/check",
+    "wssUrl": "wss://code-relay-vr-k5-5538fd9a5bea.herokuapp.com/ws",
+    "usWssUrl": "wss://code-extracttr-dt-us-k5-e98b5d0654eb.herokuapp.com/ws",
+    "wssUrls": ["wss://code-relay-vr-k5-5538fd9a5bea.herokuapp.com/ws"],
+    "authUrls": ["https://code-auth-1-d4-k5-c0f8b980705e.herokuapp.com/check"],
+    "authUrl": "https://code-auth-1-d4-k5-c0f8b980705e.herokuapp.com/check",
     "regionalUrl": "wss://wss.rebatecodeclaimer.com/ws",
-    "healthUrl": "wss://health-dashh-z2-k4-e97ef0ac10ff.herokuapp.com/ws",
-    "healthBase": "https://health-dashh-z2-k4-e97ef0ac10ff.herokuapp.com/",
-    "dashboardUrl": "https://code-dahsboard-0w-k4-89e726bae0a6.herokuapp.com/api/claim-report",
-    "dashboardBase": "https://code-dahsboard-0w-k4-89e726bae0a6.herokuapp.com/",
-    "balanceBase": "https://rebate-balance-k4-7f7aae46db4e.herokuapp.com/",
+    "healthUrl": "wss://health-dashh-z2-k5-45bbaa57925c.herokuapp.com/ws",
+    "healthBase": "https://health-dashh-z2-k5-45bbaa57925c.herokuapp.com/",
+    "dashboardUrl": "https://code-dahsboard-0w-k5-2d3416a480ea.herokuapp.com/api/claim-report",
+    "dashboardBase": "https://code-dahsboard-0w-k5-2d3416a480ea.herokuapp.com/",
+    "balanceBase": "https://rebate-balance-k5-6167d859bbcc.herokuapp.com/",
     "meta": {
         "region": "AWS - EU-east",
         "country": "Global",
